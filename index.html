@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los Juanes Resto/Bar en Florida | Cena, tragos, karaoke y eventos</title>
+
+    <meta name="description"
+        content="Los Juanes Resto/Bar en Florida, Uruguay. Cena, tragos, karaoke, música en vivo, promociones, sorteos, carta diaria y reservas.">
+    <meta name="keywords"
+        content="Los Juanes, resto bar Florida, bar Florida Uruguay, cena Florida, tragos Florida, karaoke Florida, música en vivo Florida, eventos Florida">
+    <meta name="author" content="Marcos Piro">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Los Juanes Resto/Bar - Florida">
+    <meta property="og:description" content="Cena, tragos, karaoke, música en vivo, promociones y eventos en Florida.">
+    <meta property="og:image" content="img/hero-los-juanes.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_UY">
+
+    <link rel="canonical" href="https://tudominio.com/los-juanes">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Los Juanes Resto/Bar",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "José Pedro Varela 159",
+            "addressLocality": "Florida",
+            "addressCountry": "UY"
+        },
+        "telephone": "+59898360240",
+        "email": "agupastoriniduran@gmail.com",
+        "servesCuisine": "Comida de bar, minutas, tragos",
+        "priceRange": "$$",
+        "description": "Resto bar en Florida con cena, tragos, karaoke, música en vivo, promociones y eventos."
+    }
+    </script>
+</head>
+
+<body>
+
+    <header class="header-sitio">
+        <nav class="navbar navbar-expand-lg navbar-dark nav-principal fixed-top">
+            <div class="container">
+                <a class="navbar-brand logo-navbar" href="#inicio" aria-label="Ir al inicio de Los Juanes Resto Bar">
+                    <span class="logo-reveal">
+                        <img src="img/logo.png" alt="Logo Los Juanes Resto Bar" class="img-logo-navbar">
+                    </span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-label="Abrir menú principal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#promos">Promos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#carta">Carta</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#reserva">Reservas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contacto">Mapa</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <div class="hero-overlay"></div>
+
+            <div class="container contenido-hero">
+                <div class="hero-texto">
+                    <div class="hero-logo">
+                        <span class="punto-logo grande"></span>
+                        <p>Los Juanes</p>
+                    </div>
+
+                    <p class="pre-titulo">Resto / Bar en Florida</p>
+
+                    <h1>Cena, tragos y noches para disfrutar</h1>
+
+                    <p class="texto-hero">
+                        Música en vivo, karaoke, promociones, sorteos y ambiente de resto bar en José Pedro Varela 159.
+                    </p>
+
+                    <div class="acciones-hero">
+                        <a href="#carta" class="btn btn-principal">Ver menú</a>
+                        <a href="#reserva" class="btn btn-secundario">Reservar mesa</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="promos" class="seccion seccion-promos">
+            <div class="container">
+                <div class="encabezado-seccion">
+                    <p>Promociones destacadas</p>
+                    <h2>Promos para aprovechar</h2>
+                </div>
+
+                <div class="grid-promos">
+                    <article class="promo-card">
+                        <span class="etiqueta-card">Recomendado</span>
+                        <h3>Bife de chorizo al verdeo</h3>
+                        <p>Con papas noisette o guarnición disponible.</p>
+                        <strong>$1.500</strong>
+                    </article>
+
+                    <article class="promo-card">
+                        <span class="etiqueta-card">Para compartir</span>
+                        <h3>Parrilla completa</h3>
+                        <p>Ideal para mesa familiar o grupo de amigos.</p>
+                        <strong>$12.900</strong>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="carta" class="seccion seccion-carta">
+            <div class="container">
+                <div class="encabezado-seccion">
+                    <p>Carta del local</p>
+                    <h2>Menú diario</h2>
+                </div>
+
+                <div class="tabs-carta" role="tablist">
+                    <button class="tab-activa" type="button" data-categoria="minutas">Minutas</button>
+                    <button type="button" data-categoria="parrilla">Parrilla</button>
+                    <button type="button" data-categoria="tragos">Tragos</button>
+                    <button type="button" data-categoria="postres">Postres</button>
+                </div>
+
+                <div id="listaCarta" class="lista-carta"></div>
+            </div>
+        </section>
+
+        <section id="eventos" class="seccion seccion-eventos">
+            <div class="container">
+                <div class="evento-box">
+                    <div>
+                        <p class="pre-titulo">Agenda</p>
+                        <h2>Shows, karaoke y noches especiales</h2>
+                        <p>
+                            Un espacio para anunciar artistas invitados, DJ, baile, aniversarios, sorteos y cenas
+                            temáticas.
+                        </p>
+                    </div>
+
+                    <img src="img/musicaEnVIvo.png" alt="Música en vivo en Los Juanes Resto Bar">
+                </div>
+            </div>
+        </section>
+
+        <section id="sorteos" class="seccion seccion-sorteos">
+            <div class="container">
+                <div class="encabezado-seccion">
+                    <p>Participá</p>
+                    <h2>Sorteos de Los Juanes</h2>
+                </div>
+
+                <form id="formSorteo" class="form-box">
+                    <input type="text" id="nombreSorteo" placeholder="Nombre completo">
+                    <input type="tel" id="telefonoSorteo" placeholder="Teléfono">
+                    <button type="submit" class="btn btn-principal w-100">Participar</button>
+                    <p id="mensajeSorteo" class="mensaje-form"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="reserva" class="seccion seccion-reserva">
+            <div class="container">
+                <div class="encabezado-seccion">
+                    <p>Reservá tu lugar</p>
+                    <h2>Reserva de mesa</h2>
+                </div>
+
+                <form id="formReserva" class="form-box">
+                    <input type="text" id="nombreReserva" placeholder="Nombre">
+                    <input type="tel" id="telefonoReserva" placeholder="Teléfono">
+
+                    <div class="grupo-doble">
+                        <input type="date" id="fechaReserva">
+                        <input type="time" id="horaReserva">
+                    </div>
+
+                    <div class="grupo-doble">
+                        <select id="personasReserva">
+                            <option value="">Personas</option>
+                            <option value="2">2 personas</option>
+                            <option value="4">4 personas</option>
+                            <option value="6">6 personas</option>
+                            <option value="8">8 o más</option>
+                        </select>
+
+                        <select id="zonaReserva">
+                            <option value="">Zona</option>
+                            <option value="Mesa común">Mesa común</option>
+                            <option value="Cerca del show">Cerca del show</option>
+                            <option value="Barra">Barra</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-principal w-100">Confirmar reserva</button>
+                    <p id="mensajeReserva" class="mensaje-form"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="galeria" class="seccion seccion-galeria">
+            <div class="container">
+                <div class="encabezado-seccion">
+                    <p>Momentos</p>
+                    <h2>Galería del local</h2>
+                </div>
+
+                <div id="galeriaFotos" class="galeria-grid">
+                    <img src="img/fachada.png" alt="Fachada de Los Juanes Resto Bar en Florida">
+                    <img src="img/cliente1.png" alt="Publicación de carta de Los Juanes">
+                    <img src="img/cliente2.png" alt="Sorteo de Los Juanes Resto Bar">
+                    <img src="img/cliente3.png" alt="Clientes disfrutando en Los Juanes">
+                </div>
+
+                <div class="subir-foto">
+                    <h3>Agregar foto a la galería</h3>
+                    <p>Demo visual para mostrar cómo el local podría cargar fotos de eventos o clientes.</p>
+                    <input type="file" id="inputFoto" accept="image/*">
+                </div>
+            </div>
+        </section>
+
+        <section id="comentarios" class="seccion seccion-comentarios">
+            <div class="container">
+                <div class="encabezado-seccion">
+                    <p>Comunidad</p>
+                    <h2>Dejá tu comentario</h2>
+                </div>
+
+                <form id="formComentario" class="form-box">
+                    <input type="text" id="nombreComentario" placeholder="Tu nombre">
+                    <input type="email" id="emailComentario" placeholder="Tu email">
+                    <textarea id="textoComentario" rows="4" placeholder="Contanos tu experiencia"></textarea>
+                    <button type="submit" class="btn btn-principal w-100">Enviar comentario</button>
+                </form>
+
+                <div id="listaComentarios" class="comentarios-lista"></div>
+            </div>
+        </section>
+
+        <section id="contacto" class="seccion seccion-contacto">
+            <div class="container">
+                <div class="encabezado-seccion">
+                    <p>Ubicación</p>
+                    <h2>Mapa y contacto</h2>
+                </div>
+
+                <div class="mapa">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1389.2152590064409!2d-56.216062456104716!3d-34.091826899956985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a102b2605cf573%3A0xab5557eefab9c808!2sLOS%20JUANES%20RESTO%20BAR!5e0!3m2!1ses!2suy!4v1780844245949!5m2!1ses!2suy"
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        title="Ubicación de Los Juanes Resto Bar en Florida"></iframe>
+                </div>
+
+                <div class="contacto-simple">
+                    <p>Email: agupastoriniduran@gmail.com</p>
+                    <p>Para reservas rápidas, usá el botón verde de WhatsApp.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <a href="https://wa.me/59898360240" target="_blank" class="whatsapp-flotante">
+        WhatsApp
+    </a>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 <em>DevActive</em> - <em>Marcos Juarez</em> "Los Juanes Resto/Bar". Todos los derechos reservados.
+            </p>
+            <p>Sitio web desarrollado por grupo <em>DevActive</em></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
